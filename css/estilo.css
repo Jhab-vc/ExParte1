@@ -1,0 +1,34 @@
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 5fr 1fr;
+    grid-template-rows: 1fr 5fr 1fr;
+    grid-template-areas: 
+    "cabecera cabecera cabecera"
+    "menu contenido publicidad"
+    "pie pie pie";
+}
+.cabecera {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: center;
+}
+.menu {
+    grid-area: menu;
+}
+.contenido {
+    grid-area: contenido;
+}
+.publicidad {
+    width: 100%;
+    grid-area: publicidad;
+}
+.pie {
+    grid-area: pie;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
